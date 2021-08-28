@@ -15,6 +15,7 @@ conf: dictionary of training settings, this is the input json file
     "z_dim"       # the dimension of the generator vector
     "device"      # contains a device type
 ```
+For more information about what a json file should contain, see the page [configuring the config](https://github.com/maximkm/StyleGAN/wiki/Configuring-the-config).
 
 Now let's look at how to add your model to this loader by looking at `start.py`:
 
